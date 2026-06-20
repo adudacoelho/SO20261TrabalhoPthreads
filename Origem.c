@@ -10,16 +10,15 @@
 #include <math.h>
 #include <time.h>
 
-#define SEMENTE       42     /* Semente fixa para reproducibilidade */
+#define SEMENTE       42    
 
-#define LINHAS       15000   /* Altura da matriz principal        */
-#define COLUNAS      15000   /* Largura da matriz principal       */
+#define LINHAS       15000   
+#define COLUNAS      15000   
 
-#define BLOCO_LINHAS  100    /* Altura de cada macrobloco   único que muda      */
-#define BLOCO_COLUNAS 100    /* Largura de cada macrobloco    único que muda    */
+#define BLOCO_LINHAS  100    
+#define BLOCO_COLUNAS 100   
 
-#define NUM_THREADS   2      /* Numero de threads para busca paralela
-                               (ajuste conforme nucleos fisicos da sua CPU) */
+#define NUM_THREADS   2     
 
                             
 int** matriz;               
