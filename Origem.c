@@ -10,15 +10,15 @@
 #include <math.h>
 #include <time.h>
 
-#define SEMENTE       42    
+#define SEMENTE  42    
 
-#define LINHAS       15000   
-#define COLUNAS      15000   
+#define LINHAS  15000   
+#define COLUNAS  15000   
 
 #define BLOCO_LINHAS  100    
-#define BLOCO_COLUNAS 100   
+#define BLOCO_COLUNAS  100   
 
-#define NUM_THREADS   2     
+#define NUM_THREADS  2     
 
                             
 int** matriz;               
